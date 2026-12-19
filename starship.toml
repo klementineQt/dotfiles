@@ -75,7 +75,7 @@ format = '[ $user ]($style)'
 style = 'bg:peach fg:surface0'
 ssh_only = false
 ssh_symbol = '󰣀'
-format = '[ $ssh_symbol$hostname ]($style)'
+format = '[$ssh_symbol $hostname ]($style)'
 
 [directory]
 style = "fg:surface0 bg:lavender"
