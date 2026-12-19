@@ -49,6 +49,7 @@ Amazon = ""
 Android = ""
 Arch = "󰣇"
 Artix = "󰣇"
+CachyOS = ''
 CentOS = ""
 Debian = "󰣚"
 EndeavourOS = ""
@@ -74,7 +75,7 @@ format = '[ $user ]($style)'
 [hostname]
 style = 'bg:peach fg:surface0'
 ssh_only = false
-ssh_symbol = '󰣀'
+ssh_symbol = ''
 format = '[ $ssh_symbol $hostname ]($style)'
 
 [directory]
