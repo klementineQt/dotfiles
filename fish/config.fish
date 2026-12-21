@@ -21,6 +21,9 @@ if status is-interactive
     set -x MANROFFOPT "-c"
     set -x MANPAGER "sh -c 'col -bx | bat -l man -p'"
 
+    # set our theme!! beautiful catppuccin!!
+    fish_config theme choose catppuccin-mocha
+    
     # can't live wifout me starship
     starship init fish | source
 
